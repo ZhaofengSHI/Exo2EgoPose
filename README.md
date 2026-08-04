@@ -1,0 +1,2 @@
+# Exo2EgoPose
+The code of the paper "Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision-Language guided Egocentric 3D Hand Pose Forecasting"
